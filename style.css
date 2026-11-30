@@ -1,0 +1,1313 @@
+/* =========================
+   RAMZONE - GLOBAL STYLES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #080808;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+.navbar {
+    width: 100%;
+    height: 90px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #080808;
+    border-bottom: 1px solid rgba(201, 164, 92, 0.25);
+}
+
+/* LOGO */
+
+.logo a {
+    text-decoration: none;
+    color: #c9a45c;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 50px;
+    font-weight: 700;
+    letter-spacing: 5px;
+}
+
+/* NAVIGATION LINKS */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #e8e8e8;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #c9a45c;
+}
+
+/* SHOPPING BAG */
+
+.nav-icons a {
+    text-decoration: none;
+    color: #c9a45c;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: 1px solid #c9a45c;
+    padding: 10px 16px;
+    transition: 0.3s ease;
+}
+
+.nav-icons a:hover {
+    background-color: #c9a45c;
+    color: #080808;
+}
+/* =========================
+   RAMZONE - HERO SECTION
+========================= */
+
+.hero {
+    position: relative;
+    width: 100%;
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+
+    background-image: url("https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=2000&q=90");
+    background-size: cover;
+    background-position: center;
+}
+
+/* DARK OVERLAY */
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.88) 0%,
+        rgba(0, 0, 0, 0.58) 45%,
+        rgba(0, 0, 0, 0.10) 100%
+    );
+}
+
+/* HERO CONTENT */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 750px;
+    padding: 80px 0 80px 10%;
+}
+
+/* SMALL GOLD TEXT */
+
+.hero-subtitle {
+    color: #c9a45c;
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+/* MAIN HEADING */
+
+.hero-content h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(60px, 8vw, 110px);
+    font-weight: 600;
+    line-height: 0.95;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+/* DESCRIPTION */
+
+.hero-description {
+    color: #d0d0d0;
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 450px;
+    margin-bottom: 35px;
+}
+
+/* HERO BUTTON */
+
+.hero-btn {
+    display: inline-block;
+    padding: 16px 32px;
+    background-color: #c9a45c;
+    color: #080808;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    border: 1px solid #c9a45c;
+    transition: 0.4s ease;
+}
+
+.hero-btn:hover {
+    background-color: transparent;
+    color: #c9a45c;
+}
+/* =========================
+   RAMZONE - COLLECTIONS
+========================= */
+
+.collections {
+    padding: 100px 7%;
+    background-color: #0c0c0c;
+}
+
+/* COLLECTION HEADER */
+
+.collections-header {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-subtitle {
+    color: #c9a45c;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.collections-header h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 52px;
+    font-weight: 500;
+    color: #f5f0e8;
+    margin-bottom: 18px;
+}
+
+.section-description {
+    color: #a5a5a5;
+    font-size: 13px;
+    line-height: 1.9;
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+/* COLLECTION GRID */
+
+.collection-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* COLLECTION CARDS */
+
+.collection-card {
+    position: relative;
+    height: 500px;
+    overflow: hidden;
+    background-color: #171717;
+    cursor: pointer;
+}
+
+.collection-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.8s ease;
+}
+
+.collection-card:hover img {
+    transform: scale(1.06);
+}
+
+/* DARK IMAGE OVERLAY */
+
+.collection-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.85) 0%,
+        rgba(0, 0, 0, 0.25) 50%,
+        rgba(0, 0, 0, 0.05) 100%
+    );
+}
+
+/* COLLECTION TEXT */
+
+.collection-info {
+    position: absolute;
+    left: 30px;
+    right: 20px;
+    bottom: 35px;
+    z-index: 2;
+}
+
+.collection-info p {
+    color: #c9a45c;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.collection-info h3 {
+    color: #ffffff;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 34px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.collection-info a {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 10px;
+    letter-spacing: 2px;
+    padding-bottom: 7px;
+    border-bottom: 1px solid #c9a45c;
+    transition: 0.3s ease;
+}
+
+.collection-info a:hover {
+    color: #c9a45c;
+}
+/* =========================
+   RAMZONE - NEW ARRIVALS
+========================= */
+
+.new-arrivals {
+    background-color: #080808;
+    padding: 100px 7%;
+}
+
+/* SECTION HEADER */
+
+.arrivals-header {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.arrivals-header h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 52px;
+    font-weight: 500;
+    color: #f5f0e8;
+    margin-bottom: 18px;
+}
+
+/* PRODUCT GRID */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px 25px;
+}
+
+/* PRODUCT CARD */
+
+.product-card {
+    background-color: #111111;
+    transition: 0.4s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+/* PRODUCT IMAGE */
+
+.product-image {
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+    background-color: #1b1b1b;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.7s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+/* PRODUCT DETAILS */
+
+.product-details {
+    padding: 25px 20px 30px;
+}
+
+.product-category {
+    color: #c9a45c;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.product-details h3 {
+    color: #f5f0e8;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.product-price {
+    color: #b5b5b5;
+    font-size: 12px;
+    margin-bottom: 22px;
+}
+
+/* PRODUCT BUTTON */
+
+.product-btn {
+    display: inline-block;
+    color: #c9a45c;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    padding-bottom: 7px;
+    border-bottom: 1px solid #c9a45c;
+    transition: 0.3s ease;
+}
+
+.product-btn:hover {
+    color: #ffffff;
+    border-color: #ffffff;
+}
+/* ABOUT SECTION */
+
+.about-section {
+    background-color: #eae3d7;
+    color: #111111;
+    padding: 110px 10%;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.about-subtitle {
+    color: #a17b36;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.about-content h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(40px, 6vw, 72px);
+    font-weight: 500;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.about-divider {
+    width: 70px;
+    height: 1px;
+    background-color: #b18a45;
+    margin: 0 auto 30px;
+}
+
+.about-text {
+    color: #55504a;
+    font-size: 14px;
+    line-height: 2;
+    max-width: 700px;
+    margin: 0 auto 20px;
+}
+
+.about-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 30px;
+    border: 1px solid #171717;
+    color: #171717;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: 0.4s ease;
+}
+
+.about-btn:hover {
+    background-color: #171717;
+    color: #eae3d7;
+}
+/* CONTACT SECTION */
+
+.contact-section {
+    background-color: #080808;
+    color: #ffffff;
+    padding: 100px 7%;
+}
+
+.contact-header {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 70px;
+}
+
+.contact-subtitle {
+    color: #c9a45c;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.contact-header h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 60px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.contact-header > p:last-child {
+    color: #aaaaaa;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.contact-info {
+    padding: 45px;
+    border: 1px solid rgba(201, 164, 92, 0.3);
+    background-color: #111111;
+}
+
+.contact-info h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    color: #f5f0e8;
+}
+
+.contact-info > p {
+    color: #aaaaaa;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.contact-item {
+    margin-bottom: 25px;
+}
+
+.contact-item span {
+    display: block;
+    color: #c9a45c;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.contact-item p {
+    color: #dddddd;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.contact-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 15px 28px;
+    border: 1px solid #c9a45c;
+    color: #c9a45c;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: 0.4s ease;
+}
+
+.contact-btn:hover {
+    background-color: #c9a45c;
+    color: #080808;
+}
+
+.contact-message {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+    background-color: #eae3d7;
+    color: #111111;
+}
+
+.message-label {
+    color: #a17b36;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.contact-message h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 50px;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.contact-message > p:last-child {
+    color: #55504a;
+    font-size: 13px;
+    line-height: 2;
+}
+/* FOOTER */
+
+.footer {
+    background-color: #050505;
+    color: #ffffff;
+    padding: 70px 7% 25px;
+    border-top: 1px solid rgba(201, 164, 92, 0.3);
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 60px;
+}
+
+.footer-brand h2 {
+    color: #c9a45c;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    letter-spacing: 6px;
+    margin-bottom: 10px;
+}
+
+.footer-brand > p:first-of-type {
+    color: #c9a45c;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.footer-description {
+    color: #999999;
+    font-size: 13px;
+    line-height: 1.9;
+    max-width: 350px;
+}
+
+.footer-links h3 {
+    color: #c9a45c;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.footer-links a {
+    display: block;
+    color: #aaaaaa;
+    text-decoration: none;
+    font-size: 12px;
+    margin-bottom: 15px;
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #c9a45c;
+    padding-left: 5px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-bottom p {
+    color: #777777;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+/* TABLET RESPONSIVENESS */
+
+@media screen and (max-width: 900px) {
+
+    .navbar {
+        height: auto;
+        min-height: 90px;
+        padding: 25px 5%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .collection-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-container {
+        gap: 25px;
+    }
+
+    .footer-main {
+        gap: 35px;
+    }
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        padding: 25px 5%;
+    }
+
+    .logo a {
+        font-size: 30px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .nav-icons {
+        margin-top: 5px;
+    }
+
+    /* HERO */
+
+    .hero {
+        min-height: 75vh;
+        background-position: center;
+    }
+
+    .hero-content {
+        padding: 70px 7%;
+    }
+
+    .hero-content h1 {
+        font-size: 58px;
+    }
+
+    .hero-description {
+        font-size: 12px;
+    }
+
+    /* COLLECTIONS */
+
+    .collections {
+        padding: 70px 5%;
+    }
+
+    .collections-header h2 {
+        font-size: 40px;
+    }
+
+    .collection-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .collection-card {
+        height: 420px;
+    }
+
+    /* NEW ARRIVALS */
+
+    .new-arrivals {
+        padding: 70px 5%;
+    }
+
+    .arrivals-header h2 {
+        font-size: 40px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .product-image {
+        height: 420px;
+    }
+
+    /* ABOUT */
+
+    .about-section {
+        padding: 75px 7%;
+    }
+
+    .about-content h2 {
+        font-size: 42px;
+    }
+
+    .about-text {
+        font-size: 13px;
+    }
+
+    /* CONTACT */
+
+    .contact-section {
+        padding: 75px 5%;
+    }
+
+    .contact-header {
+        margin-bottom: 40px;
+    }
+
+    .contact-header h2 {
+        font-size: 42px;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .contact-info {
+        padding: 30px 25px;
+    }
+
+    .contact-message {
+        padding: 35px 25px;
+        min-height: 300px;
+    }
+
+    .contact-message h3 {
+        font-size: 40px;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        padding: 60px 6% 25px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding-bottom: 40px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+}
+/* RAMZONE LOGO */
+
+.logo img {
+    height: 140px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.logo a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+/* ============================= */
+/* MEN'S COLLECTION HERO       */
+/* ============================= */
+
+.men-hero {
+    position: relative;
+    width: 100%;
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background-image: url("https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=2000&q=90");
+    background-size: cover;
+    background-position: center;
+}
+
+.men-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.92) 0%,
+        rgba(0, 0, 0, 0.65) 45%,
+        rgba(0, 0, 0, 0.15) 100%
+    );
+}
+
+.men-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 750px;
+    padding: 100px 0 100px 10%;
+}
+
+.men-hero-subtitle {
+    color: #c9a45c;
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.men-hero-content h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(65px, 8vw, 110px);
+    font-weight: 600;
+    line-height: 0.95;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.men-hero-description {
+    color: #d0d0d0;
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 450px;
+    margin-bottom: 35px;
+}
+
+.men-hero-btn {
+    display: inline-block;
+    padding: 16px 32px;
+    background-color: #c9a45c;
+    color: #080808;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    border: 1px solid #c9a45c;
+    transition: 0.4s ease;
+}
+
+.men-hero-btn:hover {
+    background-color: transparent;
+    color: #c9a45c;
+}
+
+
+/* ============================= */
+/* MEN'S PRODUCTS SECTION      */
+/* ============================= */
+
+.men-products {
+    padding: 100px 7%;
+    background-color: #0c0c0c;
+}
+
+.men-products-header {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.men-section-subtitle {
+    color: #c9a45c;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.men-products-header h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 52px;
+    font-weight: 500;
+    color: #f5f0e8;
+    margin-bottom: 18px;
+}
+
+.men-section-description {
+    color: #a5a5a5;
+    font-size: 13px;
+    line-height: 1.9;
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+.men-product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px 25px;
+}
+
+.men-product-card {
+    background-color: #111111;
+    transition: 0.4s ease;
+}
+
+.men-product-card:hover {
+    transform: translateY(-5px);
+}
+
+.men-product-image {
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+    background-color: #1b1b1b;
+}
+
+.men-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.7s ease;
+}
+
+.men-product-card:hover .men-product-image img {
+    transform: scale(1.05);
+}
+
+.men-product-details {
+    padding: 25px 20px 30px;
+}
+
+.men-product-category {
+    color: #c9a45c;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.men-product-details h3 {
+    color: #f5f0e8;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.men-product-price {
+    color: #b5b5b5;
+    font-size: 12px;
+    margin-bottom: 22px;
+}
+
+.men-product-btn {
+    display: inline-block;
+    color: #c9a45c;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    padding-bottom: 7px;
+    border-bottom: 1px solid #c9a45c;
+    transition: 0.3s ease;
+}
+
+.men-product-btn:hover {
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+
+/* ============================= */
+/* MEN'S BRAND MESSAGE         */
+/* ============================= */
+
+.men-brand-message {
+    background-color: #eae3d7;
+    color: #111111;
+    padding: 110px 10%;
+    text-align: center;
+}
+
+.men-brand-message-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.men-brand-message-content > p:first-child {
+    color: #a17b36;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.men-brand-message-content h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(40px, 6vw, 72px);
+    font-weight: 500;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.men-brand-divider {
+    width: 70px;
+    height: 1px;
+    background-color: #b18a45;
+    margin: 0 auto 30px;
+}
+
+.men-brand-text {
+    color: #55504a;
+    font-size: 14px;
+    line-height: 2;
+    max-width: 700px;
+    margin: 0 auto 25px;
+}
+
+.men-brand-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 30px;
+    border: 1px solid #171717;
+    color: #171717;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: 0.4s ease;
+}
+
+.men-brand-btn:hover {
+    background-color: #171717;
+    color: #eae3d7;
+}
+
+
+/* ============================= */
+/* RAMZONE FOOTER              */
+/* ============================= */
+
+.footer {
+    background-color: #080808;
+    color: #f5f0e8;
+    padding: 70px 7% 25px;
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 50px;
+}
+
+.footer-brand h2 {
+    color: #c9a45c;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+}
+
+.footer-brand > p:first-of-type {
+    color: #c9a45c;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.footer-description {
+    color: #a5a5a5;
+    font-size: 13px;
+    line-height: 1.9;
+    max-width: 350px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-links h3 {
+    color: #c9a45c;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #a5a5a5;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #c9a45c;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    border-top: 1px solid rgba(201, 164, 92, 0.25);
+    padding-top: 25px;
+}
+
+.footer-bottom p {
+    color: #777777;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+
+/* ============================= */
+/* MEN'S PAGE RESPONSIVENESS   */
+/* ============================= */
+
+@media (max-width: 900px) {
+
+    .men-product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .men-hero {
+        min-height: 65vh;
+        background-position: 65% center;
+    }
+
+    .men-hero-content {
+        padding: 80px 7%;
+    }
+
+    .men-hero-content h1 {
+        font-size: 65px;
+    }
+
+    .men-hero-description {
+        font-size: 13px;
+    }
+
+    .men-products {
+        padding: 70px 5%;
+    }
+
+    .men-products-header h2 {
+        font-size: 42px;
+    }
+
+    .men-product-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px 12px;
+    }
+
+    .men-product-image {
+        height: 260px;
+    }
+
+    .men-product-details {
+        padding: 18px 12px 22px;
+    }
+
+    .men-product-details h3 {
+        font-size: 22px;
+    }
+
+    .men-product-category {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .men-product-price {
+        font-size: 11px;
+    }
+
+    .men-product-btn {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .men-brand-message {
+        padding: 80px 7%;
+    }
+
+    .footer {
+        padding: 55px 6% 25px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 20px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+
+}
+/* MEN'S PRODUCT HOVER EFFECT */
+.men-product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.men-product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+/* MEN'S PRODUCT IMAGE ZOOM */
+
+.men-product-image {
+    overflow: hidden;
+}
+
+.men-product-image img {
+    transition: transform 0.5s ease;
+}
+
+.men-product-card:hover .men-product-image img {
+    transform: scale(1.06);
+}
